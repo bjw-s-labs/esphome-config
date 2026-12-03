@@ -8,3 +8,9 @@ dependencies = [
   "esphome==2026.10.2",
   "esphome-device-builder==1.29.0"
 ]
+
+[tool.uv]
+environments = [
+    "sys_platform == 'linux'",
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
