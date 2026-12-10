@@ -579,12 +579,12 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "esphome", specifier = "==2026.11.2" },
-    { name = "esphome-device-builder", specifier = "==1.29.0" },
+    { name = "esphome-device-builder", specifier = "==1.30.0" },
 ]
 
 [[package]]
 name = "esphome-device-builder"
-version = "1.29.0"
+version = "1.30.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -602,18 +602,18 @@ dependencies = [
     { name = "voluptuous" },
     { name = "zeroconf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f7/ba/75f0ab8a211922156bd0f13c415a84bdfb4fd40ad0cb26059af973d9c856/esphome_device_builder-1.29.0.tar.gz", hash = "sha256:97bf54037dfbb16f000ff7b398319fb478963be35e4b9981923d3d129d4972d1", size = 4918214, upload-time = "2026-12-02T22:28:43.542Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/56/76/b2b95fc9b068f355ec103475e1dcdb4f3cd414a965e97ebf4bfc9df89d9d/esphome_device_builder-1.30.0.tar.gz", hash = "sha256:8046d10e77d82abebbfc7ebd8981977f18e21d1049bf348a4dd610e4bbfec93d", size = 5104188, upload-time = "2026-12-09T23:43:45.656Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b8/0e/7043e4c4be3bdc4a87c5ca975138dee2b1110433346babbb59f2cd7b9bc8/esphome_device_builder-1.29.0-py3-none-any.whl", hash = "sha256:b7e8bc6dd6725db9b2f954378803262e0134a8f59180de0ec32d345bfb307a7d", size = 8267824, upload-time = "2026-12-02T22:28:41.604Z" },
+    { url = "https://files.pythonhosted.org/packages/98/f5/802fce4e4577ab444e4e9efbebc188f0163c7c0d85b0ae4a7dbeff3899c7/esphome_device_builder-1.30.0-py3-none-any.whl", hash = "sha256:ac1eabaff71f1bde99689d682c4e44866e8853b00ca1c58f5ebda32b9d89a034", size = 8767677, upload-time = "2026-12-09T23:43:43.461Z" },
 ]
 
 [[package]]
 name = "esphome-device-builder-frontend"
-version = "0.1.402"
+version = "0.1.409"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/62/17/bec5f39cf6adb3ad495fc25d0e50dcc452a45dbbc115be0f5a21587eea8a/esphome_device_builder_frontend-0.1.402.tar.gz", hash = "sha256:0a347b0169ef4996dd7114944c2dd302809228028b20e1845682fe4413c711fd", size = 2510096, upload-time = "2026-12-02T21:53:42.437Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/03/36/759a0914c47e5ecb3d6711715c72fe8650b309c600445e632253513049fc/esphome_device_builder_frontend-0.1.409.tar.gz", hash = "sha256:0ef6d5a9f20a7b04363c736f7d9371ac7a9d9df99dddc9e83361c63d0cc9ddb3", size = 2528324, upload-time = "2026-12-09T01:07:32.117Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1c/d7/88f514929fa1b3e77c123fe33f4c9e48a15547ee09c49d35adad833f6dca/esphome_device_builder_frontend-0.1.402-py3-none-any.whl", hash = "sha256:4842dd1cf9482f5eab5691b599b8d336716518da00c4c70547cddd2f381b34fe", size = 2524101, upload-time = "2026-12-02T21:53:40.292Z" },
+    { url = "https://files.pythonhosted.org/packages/14/e6/cbb9034e39ebe20e98f638c35a8560c123a2855d7f028fe5e9985ddcd851/esphome_device_builder_frontend-0.1.409-py3-none-any.whl", hash = "sha256:d09abcf541e0d6ece74d463e7684d3c914558b4ae8d04e1ac681ec2a5cd77079", size = 2540986, upload-time = "2026-12-09T01:07:29.121Z" },
 ]
 
 [[package]]
